@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npx --version)",
+      "Bash(npx --yes create-next-app@14 . --typescript --tailwind --app --src-dir --import-alias \"@/*\" --use-npm --eslint --no-turbo)",
+      "Bash(npm install:*)",
+      "Bash(npx prisma:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npx next:*)",
+      "Bash(curl -s -o /dev/null -w \"/ %{http_code}\\\\n\" http://localhost:3100/)",
+      "Bash(curl -s -o /dev/null -w \"/auth/login %{http_code}\\\\n\" http://localhost:3100/auth/login)",
+      "Bash(curl -s -o /dev/null -w \"/auth/register %{http_code}\\\\n\" http://localhost:3100/auth/register)",
+      "Bash(curl -s -o /dev/null -w \"/profile/upload %{http_code}\\\\n\" -L http://localhost:3100/profile/upload)",
+      "Bash(node -e \"const p = require\\('pdf-parse/lib/pdf-parse.js'\\); console.log\\('pdf-parse:', typeof p\\); const m = require\\('mammoth'\\); console.log\\('mammoth.extractRawText:', typeof m.extractRawText\\);\")"
+    ]
+  }
+}
