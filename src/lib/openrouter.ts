@@ -2,7 +2,7 @@ import OpenAI from "openai";
 
 const API_KEY = process.env.OPENROUTER_API_KEY;
 const BASE_URL = process.env.OPENROUTER_BASE_URL ?? "https://openrouter.ai/api/v1";
-const DEFAULT_MODEL = process.env.OPENROUTER_MODEL ?? "google/gemma-4-31b-it:free";
+const DEFAULT_MODEL = process.env.OPENROUTER_MODEL ?? "openrouter/elephant-alpha";
 const APP_URL = process.env.NEXTAUTH_URL ?? "http://localhost:3000";
 
 const client = new OpenAI({
