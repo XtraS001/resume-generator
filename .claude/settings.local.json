@@ -13,7 +13,8 @@
       "Bash(curl -s -o /dev/null -w \"/auth/register %{http_code}\\\\n\" http://localhost:3100/auth/register)",
       "Bash(curl -s -o /dev/null -w \"/profile/upload %{http_code}\\\\n\" -L http://localhost:3100/profile/upload)",
       "Bash(node -e \"const p = require\\('pdf-parse/lib/pdf-parse.js'\\); console.log\\('pdf-parse:', typeof p\\); const m = require\\('mammoth'\\); console.log\\('mammoth.extractRawText:', typeof m.extractRawText\\);\")",
-      "Bash(ls:*)"
+      "Bash(ls:*)",
+      "Bash(npm run:*)"
     ]
   }
 }
